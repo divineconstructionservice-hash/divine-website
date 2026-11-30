@@ -7,5 +7,11 @@
   "hours": "Mon – Sat · 10:00 AM – 8:00 PM",
   "facebook": "https://facebook.com/",
   "instagram": "https://instagram.com/",
-  "youtube": "https://youtube.com/"
+  "youtube": "https://youtube.com/",
+  "founder_name": "Bishal Roy",
+  "founder_title": "Founder & CEO",
+  "founder_photo": "/assets/founder.jpg",
+  "director_name": "Mistu Das",
+  "director_title": "Director",
+  "director_photo": "/assets/director.jpg"
 }

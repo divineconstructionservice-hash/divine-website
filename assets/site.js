@@ -10,7 +10,9 @@ const DEFAULTS = {
   email: "divineconstructionservice@gmail.com",
   address: "Briddhanagar, Agartala, Tripura – 799035",
   hours: "Mon – Sat · 10:00 AM – 8:00 PM",
-  facebook: "https://facebook.com/", instagram: "https://instagram.com/", youtube: "https://youtube.com/"
+  facebook: "https://facebook.com/", instagram: "https://instagram.com/", youtube: "https://youtube.com/",
+  founder_name: "Bishal Roy",founder_title: "Founder & CEO", founder_photo: "assets/founder.jpg",
+  director_name: "Mistu Das", director_title: "Director", director_photo: "assets/director.jpg"
 };
 let SITE = { ...DEFAULTS };
 const waUrl = t => `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(t)}`;
@@ -73,6 +75,10 @@ ${showCta ? `<section class="cta-band"><div class="wrap">
     <div>
       <img class="foot-logo" src="assets/logo-hd-dark-bg.png" alt="Divine Construction &amp; Services" style="margin-bottom:18px">
       <p>Construction, earthwork, roads, piling, interiors and building material supply across Tripura. Enlisted government contractor.</p>
+      <div class="leaders">${['founder', 'director'].map(k => SITE[k + '_photo'] ? `<div class="founder">
+        <img src="${esc(SITE[k + '_photo'])}" alt="${esc(SITE[k + '_name'] || SITE[k + '_title'])}, ${esc(SITE[k + '_title'])}" loading="lazy">
+        <div>${SITE[k + '_name'] ? `<b>${esc(SITE[k + '_name'])}</b>` : ''}<small>${esc(SITE[k + '_title'])}</small><span>Divine Construction &amp; Services</span></div>
+      </div>` : '').join('')}</div>
     </div>
     <div><h5>Quick links</h5><ul>
       <li><a href="index.html">Home</a></li>

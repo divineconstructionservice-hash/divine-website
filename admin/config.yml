@@ -38,6 +38,12 @@ collections:
           - { name: facebook, label: "Facebook page link", widget: string, required: false }
           - { name: instagram, label: "Instagram link", widget: string, required: false }
           - { name: youtube, label: "YouTube link", widget: string, required: false }
+          - { name: founder_name, label: "Founder name (shown in footer)", widget: string, required: false }
+          - { name: founder_title, label: "Founder title (e.g. Founder & CEO)", widget: string, required: false }
+          - { name: founder_photo, label: "Founder photo (square)", widget: image, required: false }
+          - { name: director_name, label: "Director name (shown in footer)", widget: string, required: false }
+          - { name: director_title, label: "Director title (e.g. Director)", widget: string, required: false }
+          - { name: director_photo, label: "Director photo (square)", widget: image, required: false }
 
       # ---------- Home slider ----------
       - name: slides
