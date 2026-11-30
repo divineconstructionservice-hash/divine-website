@@ -1,0 +1,169 @@
+# ==============================================================
+#  Admin panel settings (Decap CMS)
+#  GitHub repository: divineconstructionservice-hash/divine-website
+#  (change it here if you use a different username or repo name)
+# ==============================================================
+backend:
+  name: github
+  repo: divineconstructionservice-hash/divine-website
+  branch: main
+  commit_messages:
+    update: "Update {{slug}} from admin panel"
+
+site_url: /
+display_url: /
+logo_url: /assets/logo-hd-light-bg.png
+locale: en
+
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: content
+    label: Website content
+    editor: { preview: false }
+    files:
+
+      # ---------- Contact details ----------
+      - name: settings
+        label: "📞 Contact details (phone, WhatsApp, email)"
+        file: content/settings.json
+        fields:
+          - { name: phone1, label: "Phone 1 (with +91, e.g. +917005941195)", widget: string }
+          - { name: phone2, label: "Phone 2 (with +91)", widget: string }
+          - { name: whatsapp, label: "WhatsApp number (91 + number, no +, e.g. 918575357671)", widget: string }
+          - { name: email, label: "Email", widget: string }
+          - { name: address, label: "Office address", widget: string }
+          - { name: hours, label: "Working hours", widget: string }
+          - { name: facebook, label: "Facebook page link", widget: string, required: false }
+          - { name: instagram, label: "Instagram link", widget: string, required: false }
+          - { name: youtube, label: "YouTube link", widget: string, required: false }
+
+      # ---------- Home slider ----------
+      - name: slides
+        label: "🖼️ Home page slider photos"
+        file: content/slides.json
+        fields:
+          - name: slides
+            label: Slides
+            label_singular: slide
+            widget: list
+            summary: "{{fields.caption}}"
+            fields:
+              - { name: image, label: "Photo (wide, landscape)", widget: image }
+              - { name: caption, label: "Caption", widget: string }
+
+      # ---------- Government projects ----------
+      - name: govt
+        label: "🏛️ Government projects"
+        file: content/govt.json
+        fields:
+          - name: stats
+            label: "Numbers at the top"
+            widget: list
+            summary: "{{fields.value}} – {{fields.label}}"
+            fields:
+              - { name: value, label: "Number (e.g. 25+ or ₹3 Cr+)", widget: string }
+              - { name: label, label: "Text", widget: string }
+          - name: works
+            label: "Works (newest first)"
+            label_singular: work
+            widget: list
+            summary: "{{fields.year}} · {{fields.status}} · {{fields.name}}"
+            fields:
+              - { name: name, label: "Name of work", widget: string }
+              - { name: department, label: "Department (e.g. PWD (DWS))", widget: string }
+              - { name: location, label: "Location / district", widget: string }
+              - { name: value, label: "Work value (e.g. ₹15.8 lakh)", widget: string }
+              - { name: year, label: "Year", widget: string }
+              - { name: status, label: "Status", widget: select, options: ["Ongoing", "Completed"] }
+              - { name: featured, label: "Show as a photo card?", widget: boolean, default: false }
+              - { name: image, label: "Photo (for photo cards)", widget: image, required: false }
+
+      # ---------- Projects ----------
+      - name: projects
+        label: "🏠 Projects gallery"
+        file: content/projects.json
+        fields:
+          - name: projects
+            label: Projects
+            label_singular: project
+            widget: list
+            summary: "{{fields.title}} ({{fields.category}})"
+            fields:
+              - { name: title, label: "Project name", widget: string }
+              - { name: category, label: "Category", widget: select, options: [{ label: "Home", value: "home" }, { label: "Interior", value: "interior" }, { label: "Commercial", value: "commercial" }, { label: "Earthwork and roads", value: "earthwork" }] }
+              - { name: subtitle, label: "Short line under the name", widget: string }
+              - { name: type, label: "Type and place (e.g. Duplex villa · Agartala)", widget: string }
+              - { name: meta, label: "Details (size, time, package)", widget: string }
+              - { name: description, label: "Description", widget: text }
+              - { name: image, label: "Photo", widget: image }
+
+      # ---------- Packages ----------
+      - name: packages
+        label: "💰 House construction packages and rates"
+        file: content/packages.json
+        fields:
+          - name: packages
+            label: Packages
+            label_singular: package
+            widget: list
+            summary: "{{fields.tier}} – {{fields.rate}}"
+            fields:
+              - { name: tier, label: "Package (e.g. Basic)", widget: string }
+              - { name: name, label: "Title (e.g. Essential home)", widget: string }
+              - { name: rate, label: "Rate per sq.ft (e.g. ₹1,650)", widget: string }
+              - { name: popular, label: "Mark as most popular?", widget: boolean, default: false }
+              - { name: features, label: "Features (write as Item: detail)", widget: list, field: { name: feature, label: Feature, widget: string } }
+          - { name: note, label: "Small note under packages", widget: text }
+
+      # ---------- Reviews ----------
+      - name: testimonials
+        label: "⭐ Client reviews"
+        file: content/testimonials.json
+        fields:
+          - { name: rating, label: "Google rating (e.g. 4.9)", widget: string }
+          - { name: rating_note, label: "Rating note", widget: string }
+          - name: items
+            label: Reviews
+            label_singular: review
+            widget: list
+            summary: "{{fields.name}} – {{fields.detail}}"
+            fields:
+              - { name: quote, label: "Review text", widget: text }
+              - { name: name, label: "Client name", widget: string }
+              - { name: detail, label: "Project and place", widget: string }
+
+      # ---------- Team ----------
+      - name: team
+        label: "👷 Team"
+        file: content/team.json
+        fields:
+          - name: members
+            label: Members
+            label_singular: member
+            widget: list
+            summary: "{{fields.name}} – {{fields.role}}"
+            fields:
+              - { name: name, label: "Name", widget: string }
+              - { name: role, label: "Role", widget: string }
+              - { name: photo, label: "Photo (square, optional)", widget: image, required: false }
+
+      # ---------- Blog ----------
+      - name: posts
+        label: "📝 Blog articles"
+        file: content/posts.json
+        fields:
+          - name: posts
+            label: Articles
+            label_singular: article
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: id, label: "Short link name (English, no spaces, e.g. pond-filling)", widget: string }
+              - { name: title, label: "Title", widget: string }
+              - { name: category, label: "Category (e.g. Construction)", widget: string }
+              - { name: read_time, label: "Reading time (e.g. 4 min)", widget: string }
+              - { name: image, label: "Photo", widget: image }
+              - { name: summary, label: "One-line summary", widget: string }
+              - { name: body, label: "Article", widget: markdown }

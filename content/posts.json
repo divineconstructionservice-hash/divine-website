@@ -1,0 +1,58 @@
+{
+  "posts": [
+    {
+      "id": "cost",
+      "title": "House construction cost per sq.ft in 2026",
+      "category": "Construction",
+      "read_time": "5 min",
+      "image": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80",
+      "summary": "What you actually pay for — structure, finishing and extras.",
+      "body": "In Agartala and nearby areas, a standard RCC house usually costs between ₹1,650 and ₹2,400 per sq.ft of built-up area. The big difference comes from the finishing you choose, not the structure.\n\n#### Where the money goes\n\n- **Structure (about 45–50%)** — foundation, columns, beams, slabs, brickwork.\n- **Finishing (about 30–35%)** — tiles, doors, windows, paint, plaster.\n- **Services (about 15–20%)** — plumbing, sanitary, electrical.\n\n#### Costs people forget\n\n- Piling if the land is filled or soft\n- Compound wall and gate\n- Water tank, septic tank and borewell\n- Approval fees and electricity connection\n\nTip: always ask for an item-wise quotation with brand names. A low \"per sq.ft\" rate without brands often means cheaper materials later."
+    },
+    {
+      "id": "piling",
+      "title": "Building on filled land? Why piling matters",
+      "category": "Foundation",
+      "read_time": "4 min",
+      "image": "https://images.unsplash.com/photo-1697045314415-3f8d95f1a6aa?w=1000&q=80",
+      "summary": "How to keep your house safe on a filled pond or low land in Tripura.",
+      "body": "Many plots in Tripura were once ponds or paddy fields. Filled soil keeps settling for years, and a normal footing foundation can sink unevenly — causing cracks in walls and floors.\n\nPiles are long RCC columns cast deep into the ground until they reach firm soil. The building then rests on these piles instead of on the loose filled soil.\n\n#### Signs you need piling\n\n- The plot was a pond, ditch or low land\n- Water stands on the land in the rainy season\n- Soil feels soft or sticky when dug\n- You plan G+2 or more floors\n\nA soil test and an engineer's advice decide the number, depth and diameter of piles. It adds cost at the start, but saves far more in repairs later."
+    },
+    {
+      "id": "pond",
+      "title": "Pond and land filling: a step-by-step guide",
+      "category": "Earthwork",
+      "read_time": "4 min",
+      "image": "https://images.unsplash.com/photo-1575281923032-f40d94ef6160?w=1000&q=80",
+      "summary": "Soil, tipper loads, compaction and timing.",
+      "body": "1. **Drain the water** and remove mud and organic waste from the bottom.\n2. **Measure** length, width and depth to estimate soil volume and tipper loads.\n3. **Choose good soil** — avoid clay mixed with roots and garbage.\n4. **Fill in layers** of about 1 foot and compact each layer with a roller or JCB.\n5. **Let it settle** — ideally through one monsoon before building.\n\nThe dry season (November to April) is the best time for filling, when soil is easy to cut and transport and tippers can reach the site."
+    },
+    {
+      "id": "paver",
+      "title": "Paver block or CC road — which is better?",
+      "category": "Roads",
+      "read_time": "3 min",
+      "image": "https://images.unsplash.com/photo-1631719598244-1b73ab317d01?w=1000&q=80",
+      "summary": "Cost, strength, drainage and repair compared.",
+      "body": "**Paver blocks** look neat, let rainwater seep through the joints, and are easy to repair — lift a few blocks, fix the base, put them back. Great for lanes, courtyards, parking and campuses.\n\n**CC (concrete) roads** are very strong and need little maintenance, which suits heavy traffic and main roads, but repairs mean cutting and re-casting concrete.\n\n#### Quick rule\n\n- Homes, yards, colony lanes, parking → paver block (60–80 mm)\n- Heavy vehicle and main access roads → CC or bituminous"
+    },
+    {
+      "id": "vastu",
+      "title": "Vastu tips for a modern home",
+      "category": "Vastu",
+      "read_time": "4 min",
+      "image": "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?w=1000&q=80",
+      "summary": "Kitchen, pooja room and bedroom placement made simple.",
+      "body": "- **Main entrance:** north or east is considered most auspicious.\n- **Kitchen:** south-east, cooking facing east.\n- **Pooja room:** north-east corner of the house.\n- **Master bedroom:** south-west.\n- **Water tank:** overhead in south-west, underground in north-east.\n\nGood Vastu and good design usually agree — east and north light, cross-ventilation and a calm, clutter-free centre of the house. We plan both together from the start."
+    },
+    {
+      "id": "kitchen",
+      "title": "Choosing the right modular kitchen",
+      "category": "Interior",
+      "read_time": "5 min",
+      "image": "https://images.unsplash.com/photo-1556912173-3bb406ef7e77?w=1000&q=80",
+      "summary": "Layouts, materials and hardware explained.",
+      "body": "#### Layouts\n\n- **L-shape** — best for most Indian homes, good corner storage.\n- **Parallel** — for narrow kitchens, two working counters.\n- **U-shape** — lots of storage for larger kitchens.\n\n#### Materials that last in Tripura's humidity\n\n- BWP (boiling water proof) plywood for base cabinets\n- Laminate or acrylic shutters\n- Granite or quartz counter\n- Soft-close hinges and channels from a good brand"
+    }
+  ]
+}

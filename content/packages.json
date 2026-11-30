@@ -1,0 +1,8 @@
+{
+  "note": "Rates exclude piling (if needed), compound wall, interiors and government fees. GST as applicable.",
+  "packages": [
+    { "tier": "Basic", "name": "Essential home", "rate": "₹1,650", "popular": false, "features": ["Cement: ACC / Dalmia or equal", "Steel: ISI Fe-500", "Flooring: vitrified tiles up to ₹45/sq.ft", "Doors: flush doors, wooden frame", "Paint: tractor emulsion inside", "Sanitary: Parryware or equal"] },
+    { "tier": "Classic", "name": "Family home", "rate": "₹1,950", "popular": true, "features": ["Cement: UltraTech / ACC", "Steel: Tata Tiscon Fe-500D", "Flooring: vitrified tiles up to ₹70/sq.ft", "Doors: teak main door, flush inside", "Paint: Asian Paints premium emulsion", "Sanitary: Jaquar / Cera"] },
+    { "tier": "Premium", "name": "Luxury home", "rate": "₹2,400", "popular": false, "features": ["Cement: UltraTech premium", "Steel: Tata Tiscon Fe-550D", "Flooring: large tiles / marble / granite", "Doors: teak with designer hardware", "Paint: Royale / texture finishes", "Sanitary: Jaquar / Kohler"] }
+  ]
+}

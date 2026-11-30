@@ -1,0 +1,22 @@
+{
+  "stats": [
+    { "value": "25+", "label": "Government works executed" },
+    { "value": "₹3 Cr+", "label": "Total work value" },
+    { "value": "6", "label": "Departments served" },
+    { "value": "5", "label": "Districts of Tripura" }
+  ],
+  "works": [
+    { "name": "Construction of RCC two-storey school building with toilet block", "department": "School Education", "location": "West Tripura", "value": "₹42 lakh", "year": "2026", "status": "Ongoing", "featured": true, "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=700&q=75" },
+    { "name": "Construction of Anganwadi centre building", "department": "Social Welfare", "location": "Sepahijala", "value": "₹12 lakh", "year": "2026", "status": "Ongoing", "featured": true, "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=700&q=75" },
+    { "name": "Earthwork and brick soling of village road", "department": "Rural Development", "location": "Gomati", "value": "₹14.5 lakh", "year": "2026", "status": "Ongoing", "featured": false, "image": "" },
+    { "name": "Construction of dug and injection wells under rural water supply scheme", "department": "PWD (DWS)", "location": "Dhalai", "value": "₹15.8 lakh", "year": "2025", "status": "Completed", "featured": true, "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=700&q=75" },
+    { "name": "Maintenance of CI/DI/PVC pipeline with sluice valve chambers", "department": "PWD (DWS)", "location": "Gandacherra", "value": "₹9.5 lakh", "year": "2025", "status": "Completed", "featured": true, "image": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=700&q=75" },
+    { "name": "Brick soling and RCC drain along village road", "department": "Rural Development", "location": "Khowai", "value": "₹18 lakh", "year": "2025", "status": "Completed", "featured": true, "image": "https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?w=700&q=75" },
+    { "name": "Boundary wall, gate and surface drain for office complex", "department": "Urban Development", "location": "Agartala", "value": "₹8 lakh", "year": "2024", "status": "Completed", "featured": true, "image": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=700&q=75" },
+    { "name": "Re-excavation of community pond with ghat", "department": "Rural Development", "location": "West Tripura", "value": "₹6.2 lakh", "year": "2024", "status": "Completed", "featured": false, "image": "" },
+    { "name": "Pipeline extension and house connections", "department": "PWD (DWS)", "location": "Dhalai", "value": "₹11.3 lakh", "year": "2024", "status": "Completed", "featured": false, "image": "" },
+    { "name": "Repair and renovation of school building", "department": "School Education", "location": "Sepahijala", "value": "₹7.4 lakh", "year": "2023", "status": "Completed", "featured": false, "image": "" },
+    { "name": "Construction of RCC culvert and side drain", "department": "PWD (R&B)", "location": "Khowai", "value": "₹9.9 lakh", "year": "2023", "status": "Completed", "featured": false, "image": "" },
+    { "name": "Paver block pathway in public premises", "department": "Urban Development", "location": "Agartala", "value": "₹5.6 lakh", "year": "2023", "status": "Completed", "featured": false, "image": "" }
+  ]
+}

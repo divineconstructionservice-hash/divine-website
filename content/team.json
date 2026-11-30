@@ -1,0 +1,8 @@
+{
+  "members": [
+    { "name": "Proprietor name", "role": "Founder and proprietor", "photo": "" },
+    { "name": "Engineer name", "role": "Civil engineer", "photo": "" },
+    { "name": "Supervisor name", "role": "Site supervisor", "photo": "" },
+    { "name": "Designer name", "role": "Interior designer", "photo": "" }
+  ]
+}
